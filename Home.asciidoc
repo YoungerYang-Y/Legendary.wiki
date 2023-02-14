@@ -1,1 +1,5 @@
 Welcome to the Legendary wiki!
+
+# TODO
+
+- [ ] Spring Cache + Redis + FastJSON
